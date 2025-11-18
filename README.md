@@ -1,0 +1,2 @@
+# randomized linear regression using CountSketch
+Implemented randomized linear regression using CountSketch to accelerate least-squares solving, comparing sketch-and-solve performance against classical SVD-based regression. Demonstrated that direct CountSketch projection yields accurate solutions with small sketch sizes, while an alternative QR/SVD-based method fails due to numerical instability. 
